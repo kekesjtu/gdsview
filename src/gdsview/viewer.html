@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gdsview</title>
+  <style>/* VIEWER_STYLE */</style>
+</head>
+<body>
+  <header class="document">
+    <span class="brand">gdsview</span>
+    <h1 id="source"></h1>
+    <span class="cell" id="cell"></span>
+  </header>
+  <main class="workspace">
+    <aside class="sidebar" aria-labelledby="layer-heading">
+      <header class="sidebar-header">
+        <h2 id="layer-heading">图层</h2>
+        <span id="visible-count" aria-live="polite"></span>
+        <button type="button" id="show-all">恢复全层</button>
+      </header>
+      <ul id="layers"></ul>
+    </aside>
+    <section class="viewport" aria-label="版图视图">
+      <div class="toolbar" role="group" aria-label="缩放控制">
+        <button type="button" id="zoom-out" aria-label="缩小" title="缩小">−</button>
+        <button type="button" id="zoom-in" aria-label="放大" title="放大">+</button>
+        <button type="button" id="fit">适应窗口</button>
+      </div>
+      <canvas id="layout" tabindex="0" aria-label="版图画布" aria-describedby="controls">
+        此浏览器不支持 Canvas。
+      </canvas>
+      <output id="scale" aria-label="比例尺"></output>
+      <p id="empty" hidden>当前没有可见图层</p>
+      <p id="controls">滚轮缩放 · 拖动平移</p>
+      <noscript>请启用 JavaScript 以查看版图。</noscript>
+    </section>
+  </main>
+  <script id="layout-data" type="application/json"><!-- LAYOUT_DATA --></script>
+  <script>/* VIEWER_SCRIPT */</script>
+</body>
+</html>

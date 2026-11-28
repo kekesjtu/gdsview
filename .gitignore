@@ -1,0 +1,16 @@
+# Task workspace and local outputs
+/.scratch/
+/tmp/
+/release/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Python environment and generated files
+/.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+/build/
+/dist/
